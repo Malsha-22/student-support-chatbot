@@ -65,7 +65,7 @@ prompts or question sets, so they are a development history, not like-for-like c
 
 ## Credits and use of generative AI
 The code, the ontology, the test questions and the knowledge-base summaries were drafted
-with Claude (Anthropic). The author ran the system on their own computer, carried out the
+with the assistance of Claude (Anthropic). The evaluation scores were suggested by AI tools and reviewed by the author. The author ran the system on their own computer, carried out the
 tests and recorded the results. Sources are listed at the top of each document in
 `knowledge_base/`.
 Libraries: Ollama, FAISS, Owlready2, NumPy, Streamlit. Models: Llama 3.2, nomic-embed-text.
