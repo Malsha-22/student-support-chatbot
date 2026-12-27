@@ -1,0 +1,8 @@
+﻿Do I need a doctors note if I am ill on exam day? | answer ['exam_stress-0', 'exam_stress-1', 'exam_rules-1'] | According to [3], a student who cannot attend or sit an examination because of illness must submit the certificate to the Assistant Registrar of the faculty within seven days of the sickness. 
+
+Can I postpone my studies for a year for health reasons? | answer ['exam_rules-1', 'exam_rules-3', 'adjustment-1'] | According to [2], a deferment for medical reasons needs a Faculty Board recommendation and Vice Chancellor approval, and generally does not exceed one year. This suggests that a one-year deferment is possible, but it's not guaranteed. 
+
+Where do I find a counsellor? | answer ['adjustment-1', 'counselling_service-0', 'counselling_service-2'] | According to [2], trained counsellors are available to students who are facing challenges in their studies or relationships, or other issues. You can schedule a consultation by reaching out to the university counselling service. 
+
+How many classes can I miss before I am barred from the final paper? | answer ['exam_rules-0', 'exam_rules-3', 'exam_rules-2'] | According to [1], an attendance record of at least 80% is required to sit an end semester examination. This means that if you miss more than 20% of classes, you may not be eligible to sit the final paper. 
+
