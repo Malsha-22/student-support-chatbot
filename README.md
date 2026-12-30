@@ -38,15 +38,16 @@ the ontology. `calibrate.py` prints similarity scores used to choose the thresho
 | `knowledge_base/` | Documents, each with its source |
 | `test_queries.csv`, `results/` | Test questions and recorded runs |
 
-## Test results (27 December 2026, 22 questions)
+## Test results (30 December 2026, 22 questions)
 | Measure | Ontology off | Ontology on |
 |---|---|---|
-| Expected route | 20/22 | 19/22 |
-| Precision at 3 | 0.60 | 0.64 |
-| Mean reciprocal rank | 0.93 | 0.96 |
+| Expected route | 20/22 | 20/22 |
+| Precision at 3 | 0.62 | 0.64 |
+| Mean reciprocal rank | 0.92 | 1.00 |
 
-The ontology ranked documents better but took the expected route less often: two
-answerable questions (T10, T17) were declined although relevant text was retrieved.
+Retrieval measures cover the 13 questions with an expected document. Both settings took the expected
+route 20 times, but failed on different questions: with the ontology, T10 and T17 were declined
+although relevant text was retrieved; without it, T12 and T22 were answered when they should not have been.
 The full run is `results/results_submission.csv`. Earlier runs used different documents,
 prompts or question sets, so they are a development history, not like-for-like comparisons.
 

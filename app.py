@@ -56,6 +56,10 @@ if query := st.chat_input("Ask about studying, exams, university life or support
                 result = bot.ask(full, use_ontology, allow_clarify=pending is None)
         except Exception as error:
             st.error(f"Could not reach the local model. Is Ollama running? ({error})")
+            st.warning("I could not check your message. If you are in danger or thinking of harming "
+                       "yourself, call 1926 or 1333 (24 hours), or 110 in an emergency.")
+            for line in bot.kg.referrals([bot.kg.crisis()]):
+                st.info(line)
             st.stop()
         if result["route"] == "clarify":
             st.session_state["pending"] = query
